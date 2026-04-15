@@ -72,6 +72,6 @@ Contributions are welcome.
 **Janya Kansara**  
 **Kavy Sachaniya**  
 
-GitHub: https://github.com/j4nya-BinSrcs
+GitHub: https://github.com/kavyysachaniya
 
 
